@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apple plazma | 5万円で手に入れる、究極の自由。</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #fbfbfd;
+            color: #1d1d1f;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at center, #ffffff 0%, #f5f5f7 100%);
+        }
+
+        .cta-gradient {
+            background: linear-gradient(135deg, #0071e3 0%, #00d4ff 100%);
+        }
+
+        .product-shadow {
+            box-shadow: 0 50px 100px -20px rgba(0,0,0,0.12), 0 30px 60px -30px rgba(0,0,0,0.15);
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 top-0 left-0">
+        <div class="max-w-7xl mx-auto px-6 h-12 flex items-center justify-between">
+            <span class="font-bold text-lg tracking-tight">apple plazma</span>
+            <a href="#buy" class="bg-black text-white text-xs px-3 py-1.5 rounded-full hover:opacity-80 transition">購入</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <p class="text-blue-600 font-bold mb-4 tracking-widest uppercase">New Release</p>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tighter leading-none">
+                コンセントは、<br class="hidden md:block">もう捨てた。
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-500 mb-10 max-w-2xl mx-auto font-medium">
+                太陽で動く。電波でつながる。<br>
+                5万円で手に入れる、あなたの新しい自由。
+            </p>
+            <div class="flex justify-center gap-4 mb-16">
+                <a href="#buy" class="bg-black text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-gray-800 transition shadow-xl">今すぐ購入する</a>
+            </div>
+            
+            <!-- Main Product Image -->
+            <div class="relative max-w-4xl mx-auto">
+                <img src="https://images.unsplash.com/photo-1517336712461-481a0fd20751?auto=format&fit=crop&q=80&w=1200" 
+                     alt="apple plazma laptop" 
+                     class="product-shadow rounded-3xl floating border-4 border-white">
+                <!-- Solar Icon Badge -->
+                <div class="absolute -top-10 -right-5 md:right-0 bg-white p-6 rounded-2xl shadow-2xl text-center">
+                    <i class="fas fa-sun text-4xl text-orange-400 mb-2"></i>
+                    <p class="text-xs font-bold text-gray-400 uppercase">Powered by Sun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASONA: Problem & Agitation -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">いつまで「場所」と「お金」に<br>縛られますか？</h2>
+            <div class="grid md:grid-cols-2 gap-12 text-gray-600 text-lg leading-relaxed">
+                <p>カフェに入っても電源席が空いていない。テザリングでスマホのバッテリーとギガが削られていく。最新のPCは20万円を超え、買うのを躊躇してしまう…。</p>
+                <p>若者の「やりたいこと」を、環境が制限している。そのストレスは、あなたのクリエイティビティを少しずつ奪っています。これ以上、不自由を我慢しないでください。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASONA: Solution (Features) -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-bold mb-4">apple plazmaが、<br>すべての制限を破壊する。</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-solar-panel text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Solar Battery</h3>
+                    <p class="text-gray-500 leading-relaxed">天板全面に配置されたプラズマ・ソーラーパネル。太陽光はもちろん、室内の光でもチャージ。コンセントを探す旅は今日で終わりです。</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-satellite-dish text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Plazma Wireless</h3>
+                    <p class="text-gray-500 leading-relaxed">Wi-Fi不要、テザリング不要。独自の電波受信チップが、地球上のどこにいてもあなたを爆速オンラインへと導きます。</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-tags text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Young-50k Price</h3>
+                    <p class="text-gray-500 leading-relaxed">最新スペックを、20代が手の届く5万円で。余計な中間マージンを排除し、若者の挑戦だけを応援する価格設定を実現しました。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASONA: Social Proof (Users Voice) -->
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center">既に自由を手に入れた人たち。</h2>
+            <div class="flex flex-wrap -mx-4">
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="p-8 bg-gray-50 rounded-3xl">
+                        <img src="https://i.pravatar.cc/150?u=1" alt="user" class="w-12 h-12 rounded-full mb-4">
+                        <p class="text-gray-600 mb-6 italic">「電源席を求めて三千里…みたいな生活が終わりました。公園のベンチが最高のオフィスです！」</p>
+                        <p class="font-bold text-sm">佐藤 健太 / 23歳・デザイナー</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="p-8 bg-gray-50 rounded-3xl">
+                        <img src="https://i.pravatar.cc/150?u=2" alt="user" class="w-12 h-12 rounded-full mb-4">
+                        <p class="text-gray-600 mb-6 italic">「とにかく軽いし、Wi-Fi設定がいらないのが神。開いた瞬間仕事ができるのがこんなに快適とは。」</p>
+                        <p class="font-bold text-sm">田中 舞 / 28歳・ライター</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 px-4 mb-8">
+                    <div class="p-8 bg-gray-50 rounded-3xl">
+                        <img src="https://i.pravatar.cc/150?u=3" alt="user" class="w-12 h-12 rounded-full mb-4">
+                        <p class="text-gray-600 mb-6 italic">「浮いた15万円で新しいスクールに通い始めました。5万円で人生が変わるきっかけをもらえた。」</p>
+                        <p class="font-bold text-sm">伊藤 亮 / 31歳・副業家</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASONA: Narrow down & Action (CTA) -->
+    <section id="buy" class="py-24">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="cta-gradient rounded-[3rem] p-12 md:p-20 text-white text-center relative overflow-hidden shadow-2xl">
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-6xl font-black mb-6">さあ、自由を手に入れよう。</h2>
+                    <p class="text-xl opacity-90 mb-10">apple plazma 日本上陸記念・先行予約受付中。</p>
+                    
+                    <div class="bg-white/10 backdrop-blur-md inline-block p-8 rounded-3xl mb-12">
+                        <p class="text-sm uppercase tracking-widest mb-2 opacity-80">通常価格 ¥198,000</p>
+                        <p class="text-6xl font-black italic">¥50,000</p>
+                        <p class="text-sm mt-2 font-bold">(税込・送料無料)</p>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <button class="bg-white text-blue-600 px-12 py-5 rounded-full text-2xl font-black hover:scale-105 transition shadow-2xl mb-6">
+                            今すぐ購入する
+                        </button>
+                        <p class="text-sm opacity-70">※現在、SNSでの反響により配送まで2週間ほど頂いております。</p>
+                    </div>
+                </div>
+                
+                <!-- Background Decoration -->
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-white opacity-10 rounded-full"></div>
+                <div class="absolute -top-20 -right-20 w-80 h-80 bg-black opacity-10 rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white text-center text-gray-400 text-xs">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="mb-4">© 2026 apple plazma Japan. All rights reserved.</p>
+            <p>1年間のメーカー保証 / 国内24時間チャットサポート / 全国送料無料</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
